@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">CoinWatch</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_favorites">Favorites</string>
+    <string name="tab_search">Search</string>
+    <string name="search_coins_hint">Search coins…</string>
+    <string name="search_all_hint">Search any coin (e.g. eth)</string>
+    <string name="search_hint_message">Type at least 2 letters to search every coin on CoinGecko.</string>
+    <string name="search_no_results">No coins match \"%1$s\"</string>
+    <string name="no_matches">No coins match your search</string>
+    <string name="favorites_empty">No favorites yet.\nLong-press any coin to pin it here.</string>
+    <string name="pinned">⭐ Pinned %1$s</string>
+    <string name="unpinned">Unpinned %1$s</string>
+    <string name="favorite">Fav</string>
+    <string name="favorited">Faved</string>
+    <string name="detail_title">%1$s (%2$s)</string>
+    <string name="stat_market_cap">Market Cap</string>
+    <string name="stat_volume">24h Volume</string>
+    <string name="stat_rank">Rank</string>
+    <string name="about">About</string>
+    <string name="no_description">No description available.</string>
+    <string name="range_24h">24h</string>
+    <string name="range_7d">7d</string>
+    <string name="range_30d">30d</string>
+    <string name="range_1y">1y</string>
+    <string name="error_network">Couldn\'t load prices. Check your connection and pull down to retry.</string>
+    <string name="error_rate_limited">CoinGecko\'s free API is busy (rate limit). Wait a minute and try again.</string>
+    <string name="coin_icon_desc">Coin icon</string>
+    <string name="favorite_desc">Favorite</string>
+</resources>

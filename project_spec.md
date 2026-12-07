@@ -27,19 +27,19 @@ CoinWatch is an Android app for tracking cryptocurrency prices. Users browse a l
 
 **Required Must-have Stories**
 
-- User can view a scrolling list of top cryptocurrencies with icon, name, price and 24h % change
-- User can search for a coin by name or symbol
-- User can tap a coin to see its detail screen (price chart, market cap, volume, description)
-- User can long-press a coin to pin/unpin it as a favorite
-- User can pull to refresh prices
-- App uses consistent custom styling (dark theme; green for gains, red for losses)
+- [x] User can view a scrolling list of top cryptocurrencies with icon, name, price and 24h % change
+- [x] User can search for a coin by name or symbol
+- [x] User can tap a coin to see its detail screen (price chart, market cap, volume, description)
+- [x] User can long-press a coin to pin/unpin it as a favorite
+- [x] User can pull to refresh prices
+- [x] App uses consistent custom styling (dark theme; green for gains, red for losses)
 
 **Optional Nice-to-have Stories**
 
-- User can set price alerts
-- User can enter holdings to see total portfolio value
-- User can switch chart range (24h / 7d / 30d / 1y)
-- User can change display currency
+- [ ] User can set price alerts
+- [ ] User can enter holdings to see total portfolio value
+- [x] User can switch chart range (24h / 7d / 30d / 1y)
+- [ ] User can change display currency
 
 ### 2. Screen Archetypes
 
@@ -82,8 +82,17 @@ CoinWatch is an Android app for tracking cryptocurrency prices. Users browse a l
 ## Wireframes
 
 [Add picture of your hand sketched wireframes in this section]
-<img src="YOUR_WIREFRAME_IMAGE_URL" width=600>
+<img src="wireframe.png" width=600>
 
 ### [BONUS] Digital Wireframes & Mockups
 
 ### [BONUS] Interactive Prototype
+
+## Build Progress
+
+### Sprint 1 (Unit 9)
+
+All required stories are done, plus the chart range switch. Price alerts, the portfolio tracker and the currency switch are planned for Sprint 2.
+
+<!-- TODO: Add a GIF/video of the current build -->
+<img src="YOUR_SPRINT1_GIF_URL" width=300>

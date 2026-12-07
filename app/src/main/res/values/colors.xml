@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#0D1117</color>
+    <color name="surface">#161B22</color>
+    <color name="surface_raised">#1F2630</color>
+    <color name="divider">#2A313C</color>
+    <color name="brand_gold">#F7B500</color>
+    <color name="text_primary">#F0F3F6</color>
+    <color name="text_secondary">#8B949E</color>
+    <color name="gain_green">#16C784</color>
+    <color name="loss_red">#EA3943</color>
+    <color name="black">#FF000000</color>
+</resources>
